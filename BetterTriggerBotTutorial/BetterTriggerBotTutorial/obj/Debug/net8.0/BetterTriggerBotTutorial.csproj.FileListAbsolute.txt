@@ -1,0 +1,17 @@
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\BetterTriggerBotTutorial.exe
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\BetterTriggerBotTutorial.deps.json
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\BetterTriggerBotTutorial.runtimeconfig.json
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\BetterTriggerBotTutorial.dll
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\BetterTriggerBotTutorial.pdb
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\swed64.dll
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.csproj.AssemblyReference.cache
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.AssemblyInfoInputs.cache
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.AssemblyInfo.cs
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.csproj.CoreCompileInputs.cache
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTr.82EBD676.Up2Date
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.dll
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\refint\BetterTriggerBotTutorial.dll
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.pdb
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\BetterTriggerBotTutorial.genruntimeconfig.cache
+C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\obj\Debug\net8.0\ref\BetterTriggerBotTutorial.dll
