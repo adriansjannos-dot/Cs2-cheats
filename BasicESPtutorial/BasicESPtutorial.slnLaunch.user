@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BasicESPtutorial\\BasicESPtutorial.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\AutoBhopHackTutorial\\AutoBhopHackTutorial\\bin\\Debug\\net8.0\\AutoBhopHackTutorial.exe",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\BetterTriggerBotTutorial\\BetterTriggerBotTutorial\\bin\\Debug\\net8.0\\BetterTriggerBotTutorial.exe",
+        "Action": "Start"
+      }
+    ]
+  }
+]

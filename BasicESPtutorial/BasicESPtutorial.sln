@@ -1,0 +1,77 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BasicESPtutorial", "BasicESPtutorial\BasicESPtutorial.csproj", "{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}"
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "AutoBhopHackTutorial", "..\AutoBhopHackTutorial\AutoBhopHackTutorial\bin\Debug\net8.0\AutoBhopHackTutorial.exe", "{C9C9DD82-53F4-07E2-7B10-68FE86222FD1}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 3b476d38-a401-11d2-aad4-00c04f990171
+		Executable = C:\Users\adria\source\repos\AutoBhopHackTutorial\AutoBhopHackTutorial\bin\Debug\net8.0\AutoBhopHackTutorial.exe
+		RemoteMachine = GAMING123
+		StartingDirectory = C:\Users\adria\source\repos\AutoBhopHackTutorial\AutoBhopHackTutorial\bin\Debug\net8.0
+		Environment = Default
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "BetterTriggerBotTutorial", "..\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\BetterTriggerBotTutorial.exe", "{354F58C3-8EC2-C24F-86E5-2FC4579EC8D5}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0\BetterTriggerBotTutorial.exe
+		RemoteMachine = GAMING123
+		StartingDirectory = C:\Users\adria\source\repos\BetterTriggerBotTutorial\BetterTriggerBotTutorial\bin\Debug\net8.0
+		Environment = Default
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoBhopHack12Tutorial", "AutoBhopHack12Tutorial\AutoBhopHack12Tutorial.csproj", "{D67C51C2-1893-41D7-8A33-463F9AA581D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Debug|x64.Build.0 = Debug|Any CPU
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Release|x64.ActiveCfg = Release|Any CPU
+		{9D7526AF-BC4C-4DA4-AB8D-AC07DDE94CBD}.Release|x64.Build.0 = Release|Any CPU
+		{C9C9DD82-53F4-07E2-7B10-68FE86222FD1}.Debug|Any CPU.ActiveCfg = Release|x64
+		{C9C9DD82-53F4-07E2-7B10-68FE86222FD1}.Debug|x64.ActiveCfg = Release|x64
+		{C9C9DD82-53F4-07E2-7B10-68FE86222FD1}.Release|Any CPU.ActiveCfg = Release|x64
+		{C9C9DD82-53F4-07E2-7B10-68FE86222FD1}.Release|x64.ActiveCfg = Release|x64
+		{354F58C3-8EC2-C24F-86E5-2FC4579EC8D5}.Debug|Any CPU.ActiveCfg = Release|x64
+		{354F58C3-8EC2-C24F-86E5-2FC4579EC8D5}.Debug|x64.ActiveCfg = Release|x64
+		{354F58C3-8EC2-C24F-86E5-2FC4579EC8D5}.Release|Any CPU.ActiveCfg = Release|x64
+		{354F58C3-8EC2-C24F-86E5-2FC4579EC8D5}.Release|x64.ActiveCfg = Release|x64
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Debug|x64.Build.0 = Debug|Any CPU
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Release|x64.ActiveCfg = Release|Any CPU
+		{D67C51C2-1893-41D7-8A33-463F9AA581D1}.Release|x64.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CE1264B-7B8A-4D71-AAC4-E446A462EBF2}
+	EndGlobalSection
+EndGlobal
